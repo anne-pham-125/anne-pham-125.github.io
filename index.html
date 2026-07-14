@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anne Pham - Incoming PhD Student, UMass Amherst</title>
+  <meta name="description" content="Anne Pham - Incoming PhD student, DREAM Lab, UMass Amherst. Research in machine learning, computational complexity, and biomedical AI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Anne Pham - back to top">Anne Pham</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <svg width="20" height="16" viewBox="0 0 20 16" fill="currentColor" aria-hidden="true">
+          <rect width="20" height="2" rx="1"/>
+          <rect y="7" width="20" height="2" rx="1"/>
+          <rect y="14" width="20" height="2" rx="1"/>
+        </svg>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Introduction">
+    <canvas id="attention-canvas" aria-hidden="true"></canvas>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <img src="profile.jpg" alt="Anne Pham" class="hero-photo">
+      <p class="hero-eyebrow mono">Computer Science &middot; UMass Amherst</p>
+      <h1 class="hero-name">Anne<br><span>Pham</span></h1>
+      <p class="hero-role">
+        <strong>Incoming PhD Student</strong> &middot; DREAM Lab, UMass Amherst<br>
+        Co-advised by Prof. Alexandra Meliou &amp; Prof. Neha Makhija
+      </p>
+      <div class="hero-links">
+        <a href="mailto:phamn.anne@gmail.com" class="btn btn-primary">phamn.anne@gmail.com</a>
+        <a href="https://github.com/annepham1512" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/anne-pham-7454a5234" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span class="mono">scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label mono">01. About</p>
+        <h2 class="section-title" id="about-heading">Background</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I graduated from Dickinson College in May 2026 with a B.S. in Computer Science and Mathematics and a minor in Economics. Over four years, my work spanned a wider-than-usual range: deep learning models that outperform physics-based methods at predicting energy localization in nonlinear lattices; a formal PSPACE-completeness proof for a combinatorial game, resolving an open problem from 2017; biologically-informed bone marrow cell classification under extreme class imbalance; and labor economics research presented at a conference in Rome.
+          </p>
+          <p>
+            The thread connecting these projects is a question I keep returning to: what makes a computational method genuinely useful? Predictive accuracy matters, but so does understanding <em>why</em> a model works. That question led me from building CNN-LSTMs to analyzing transformer attention maps against known physical indicators, and from proving complexity results to exploring quantum extensions of combinatorial games.
+          </p>
+          <p>
+            This fall I join <a href="https://dreamlab.cs.umass.edu/" target="_blank" rel="noopener noreferrer">UMass Amherst's DREAM Lab</a> as a PhD student, co-advised by Professors Alexandra Meliou and Neha Makhija. My doctoral research will sit at the intersection of machine learning and data management, applying learned models to core data systems problems and using database concepts like provenance and causality to make ML pipelines more transparent and trustworthy.
+          </p>
+        </div>
+        <aside class="about-meta" aria-label="Quick facts">
+          <div class="meta-block">
+            <div class="meta-label mono">Education</div>
+            <div class="meta-value">Dickinson College</div>
+            <div class="meta-sub">B.S. Computer Science &amp; Mathematics<br>Minor in Economics &middot; May 2026</div>
+          </div>
+          <div class="meta-block">
+            <div class="meta-label mono">Starting Fall 2026</div>
+            <div class="meta-value">UMass Amherst</div>
+            <div class="meta-sub">Ph.D. Computer Science &middot; DREAM Lab<br>Advisors: Meliou &amp; Makhija</div>
+          </div>
+          <div class="meta-block">
+            <div class="meta-label mono">Research Interests</div>
+            <div class="tags-row">
+              <span class="tag">ML for data systems</span>
+              <span class="tag">interpretable AI</span>
+              <span class="tag">complexity theory</span>
+              <span class="tag">physics ML</span>
+              <span class="tag">biomedical AI</span>
+              <span class="tag">quantum computing</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research" aria-labelledby="research-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label mono">02. Research</p>
+        <h2 class="section-title" id="research-heading">Projects</h2>
+      </div>
+      <div class="research-grid">
+
+        <article class="research-card" style="--thread: #3B8FD9;">
+          <div class="card-tag mono">Physics &middot; Machine Learning</div>
+          <h3 class="card-title">Energy Localization in Nonlinear Lattices</h3>
+          <p class="card-desc">
+            Generated 100,000 sine-Gordon lattice simulations using custom ODE solvers to study spontaneous energy localization. Built a CNN-LSTM model that predicts which oscillator accumulates energy with 94.38% accuracy, substantially outperforming physics-based methods at lower computational cost.
+          </p>
+          <div class="card-stat mono">94.38% accuracy &middot; 3.75x more precise than physics-based methods</div>
+          <div class="card-advisors">Advisor: Prof. Lars English &middot; Collaborators: Noah Lape, Fedor Grishanov</div>
+        </article>
+
+        <article class="research-card" style="--thread: #5B7FCC;">
+          <span class="card-status mono">Active</span>
+          <div class="card-tag mono">Physics &middot; Interpretable AI</div>
+          <h3 class="card-title">Interpretable Transformers for Instability Prediction</h3>
+          <p class="card-desc">
+            Replaced the CNN-LSTM with a 14,000-parameter transformer using 2DRoPE positional encoding. A refined variant reached 98.2% accuracy. The current focus is analyzing attention maps against known physical indicators to determine whether the model recovers established mechanisms or identifies new ones.
+          </p>
+          <div class="card-stat mono">98.2% accuracy &middot; 14K parameters</div>
+          <div class="card-advisors">Advisors: Profs. Lars English &amp; Lulu Wang &middot; Collaborators: Aziz Muminov, Fedor Grishanov</div>
+        </article>
+
+        <article class="research-card" style="--thread: #c4673a;">
+          <span class="card-status mono">In prep</span>
+          <div class="card-tag mono">Computational Complexity</div>
+          <h3 class="card-title">Grid Slime Trail is PSPACE-Complete</h3>
+          <p class="card-desc">
+            Honors thesis. Resolves an open problem from Ferland &amp; Burke (2017) by proving that Grid Slime Trail is PSPACE-complete via a QBF reduction adapted from planar to grid graphs. Designed four gadgets: two variable, one choice, one crossover. The crossover gadget required weeks of work to resolve a critical parity conflict.
+          </p>
+          <div class="card-stat mono">Target: Fun with Algorithms / Theoretical Computer Science</div>
+          <div class="card-advisors">Advisor &amp; Co-author: Prof. Matt Ferland</div>
+        </article>
+
+        <article class="research-card" style="--thread: #6b48c8;">
+          <span class="card-status mono">Emerging</span>
+          <div class="card-tag mono">Quantum Computing &middot; Game Theory</div>
+          <h3 class="card-title">Quantum Combinatorial Game Theory</h3>
+          <p class="card-desc">
+            Exploring quantum extensions of combinatorial games, beginning with Quantum Domineering. Motivated by a desire to bring quantum algorithms into the framework of combinatorial game theory, a direction I plan to develop further at UMass Amherst.
+          </p>
+          <div class="card-advisors">Independent exploration &middot; Continuing at UMass Amherst</div>
+        </article>
+
+        <article class="research-card" style="--thread: #2e7d5e;">
+          <span class="card-status mono">arXiv</span>
+          <div class="card-tag mono">Biomedical AI</div>
+          <h3 class="card-title">CytoDINO: Bone Marrow Cell Classification</h3>
+          <p class="card-desc">
+            Fine-tuned Meta's DINOv2 with LoRA (only 8% trainable parameters, consumer GPU) to classify 21 bone marrow cell types, including rare malignant cells (n=47). Tackled a 600:1 class imbalance using hierarchical focal loss and balanced oversampling. Outperforms existing public models. Preprint on arXiv, targeting journal submission in 2026.
+          </p>
+          <div class="card-stat mono">88.2% weighted F1 &middot; 76.5% macro F1</div>
+          <div class="card-advisors">Collaborator: Aziz Muminov</div>
+        </article>
+
+        <article class="research-card" style="--thread: #9b6e28;">
+          <span class="card-status mono">Published</span>
+          <div class="card-tag mono">Labor Economics</div>
+          <h3 class="card-title">Fertility Effects of Labor Market Conditions at Graduation</h3>
+          <p class="card-desc">
+            Studied how labor market conditions at graduation affect long-term fertility outcomes, using statistical modeling in Python and R. Presented at the 46th EBES Conference in Rome (Kenderdine Student Travel Award). Published in China Economic Review, Vol. 91, June 2025.
+          </p>
+          <div class="card-stat mono">China Economic Review, Vol. 91 &middot; 2025</div>
+          <div class="card-advisors">Advisor: Prof. Jiang Ye &middot; Dana Research Assistantship (2024)</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications" aria-labelledby="pub-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label mono">03. Publications</p>
+        <h2 class="section-title" id="pub-heading">Papers</h2>
+      </div>
+      <ol class="pub-list">
+
+        <li class="pub-item">
+          <span class="pub-num mono">04</span>
+          <div class="pub-body">
+            <div class="pub-title">
+              Grid Slime Trail is PSPACE-Complete
+              <span class="pub-badge badge-prep">In preparation</span>
+            </div>
+            <div class="pub-authors"><strong>Pham, A.</strong>, &amp; Ferland, M. (in preparation)</div>
+            <div class="pub-venue mono">Target: Theoretical Computer Science</div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num mono">03</span>
+          <div class="pub-body">
+            <div class="pub-title">
+              CytoDINO: Risk-Aware and Biologically-Informed Adaptation of DINOv3 for Bone Marrow Cytomorphology
+              <span class="pub-badge badge-arxiv">arXiv preprint</span>
+            </div>
+            <div class="pub-authors"><strong>Pham, A.</strong>, &amp; Muminov, A. (2024)</div>
+            <div class="pub-venue mono">To be submitted to a scientific journal, 2026</div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num mono">02</span>
+          <div class="pub-body">
+            <div class="pub-title">
+              Machine-learning prediction of type-III instabilities and spontaneous energy localization
+              <span class="pub-badge badge-pub">Published</span>
+            </div>
+            <div class="pub-authors">Mittal, A., Grishanov, F., <strong>Pham, A.</strong>, et al. (2025)</div>
+            <div class="pub-venue mono">Journal of Applied Nonlinear Dynamics, 14(1)</div>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <span class="pub-num mono">01</span>
+          <div class="pub-body">
+            <div class="pub-title">
+              <a href="https://doi.org/10.1016/j.chieco.2025.102379" target="_blank" rel="noopener noreferrer">Fertility Effects of Labor Market Conditions at Graduation</a>
+              <span class="pub-badge badge-pub">Published</span>
+            </div>
+            <div class="pub-authors">Yin, Y., &amp; Jiang, Y. (2025) <em>- Research assistant contribution; presented at 46th EBES Conference, Rome</em></div>
+            <div class="pub-venue mono">China Economic Review, 91, 102379</div>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" aria-labelledby="exp-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label mono">04. Experience</p>
+        <h2 class="section-title" id="exp-heading">Work &amp; Teaching</h2>
+      </div>
+
+      <div class="exp-tabs" role="tablist" aria-label="Experience categories">
+        <button class="exp-tab active" role="tab" aria-selected="true" aria-controls="panel-technical" id="tab-technical">Technical</button>
+        <button class="exp-tab" role="tab" aria-selected="false" aria-controls="panel-teaching" id="tab-teaching">Teaching</button>
+        <button class="exp-tab" role="tab" aria-selected="false" aria-controls="panel-other" id="tab-other">Other</button>
+      </div>
+
+      <div id="panel-technical" class="exp-panel active" role="tabpanel" aria-labelledby="tab-technical">
+        <div class="exp-item">
+          <div class="exp-role">AI Engineer</div>
+          <div class="exp-date mono">Mar 2025 &ndash; Present</div>
+          <div class="exp-org">Academic Technology Department &middot; Dickinson College</div>
+          <ul class="exp-details">
+            <li>Leading development of a multilingual chatbot using OpenAI Whisper and GPT-5, with real-time audio processing via Flask and React</li>
+            <li>Designing a RAG pipeline allowing professors to upload course materials for context-aware student queries</li>
+            <li>Implemented SSL communications and real-time audio streaming architecture</li>
+          </ul>
+        </div>
+        <div class="exp-item">
+          <div class="exp-role">Data Technician Intern</div>
+          <div class="exp-date mono">Feb &ndash; May 2025</div>
+          <div class="exp-org">QFellows Program &middot; Dickinson College</div>
+          <ul class="exp-details">
+            <li>Built a Java application for automated tutor scheduling via survey data optimization</li>
+            <li>Analyzed post-graduation outcomes using SQL and Power BI to support career services strategy</li>
+          </ul>
+        </div>
+        <div class="exp-item">
+          <div class="exp-role">AI Engineer Intern</div>
+          <div class="exp-date mono">Mar &ndash; Aug 2024</div>
+          <div class="exp-org">FPT Software &middot; Hanoi, Vietnam</div>
+          <ul class="exp-details">
+            <li>Trained and fine-tuned YOLOv8 for industrial component detection on a 10,000-image dataset</li>
+            <li>Co-led an AI Innovation Lab focused on computer vision applications</li>
+          </ul>
+        </div>
+        <div class="exp-item">
+          <div class="exp-role">Data Analyst Intern</div>
+          <div class="exp-date mono">Jun &ndash; Aug 2023</div>
+          <div class="exp-org">FPT Software &middot; Hanoi, Vietnam</div>
+          <ul class="exp-details">
+            <li>Contributed to the foundational framework of Quy Nhon AI</li>
+            <li>Collaborated on strategies to improve work culture and align with the unit's research mission</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="panel-teaching" class="exp-panel" role="tabpanel" aria-labelledby="tab-teaching">
+        <div class="exp-item">
+          <div class="exp-role">CS Help Room Tutor</div>
+          <div class="exp-date mono">Aug 2025 &ndash; Present</div>
+          <div class="exp-org">Quantitative Reasoning Center &middot; Dickinson College</div>
+          <ul class="exp-details">
+            <li>Drop-in tutoring across computer science courses, covering programming, debugging, and conceptual understanding</li>
+          </ul>
+        </div>
+        <div class="exp-item">
+          <div class="exp-role">Quantitative Reasoning Associate / Teaching Assistant</div>
+          <div class="exp-date mono">Feb 2024 &ndash; Present</div>
+          <div class="exp-org">Quantitative Reasoning Center &middot; Dickinson College</div>
+          <ul class="exp-details">
+            <li>Tutoring and academic support across CS, mathematics, and economics courses</li>
+            <li>Assisted students with problem-solving, comprehension, and assignment completion</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="panel-other" class="exp-panel" role="tabpanel" aria-labelledby="tab-other">
+        <div class="exp-item">
+          <div class="exp-role">Bloomberg Terminal Student Consultant</div>
+          <div class="exp-date mono">Sep 2025 &ndash; Present</div>
+          <div class="exp-org">Burgess Institute for the Global Economy &middot; Dickinson College</div>
+          <ul class="exp-details">
+            <li>Technical training on Bloomberg Terminal for financial market analysis</li>
+            <li>Supporting student and faculty research projects</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section id="awards" aria-labelledby="awards-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label mono">05. Recognition</p>
+        <h2 class="section-title" id="awards-heading">Honors &amp; Awards</h2>
+      </div>
+      <div class="awards-grid">
+        <div class="award-item">
+          <div class="award-title">Upsilon Pi Epsilon Honor Society</div>
+          <div class="award-meta mono">Computing &amp; Information Disciplines &middot; Spring 2025</div>
+        </div>
+        <div class="award-item">
+          <div class="award-title">Most Creative Project Award</div>
+          <div class="award-meta mono">Red Devil Hacks, First Annual Hackathon &middot; Spring 2025</div>
+        </div>
+        <div class="award-item">
+          <div class="award-title">Kenderdine Student Travel Award</div>
+          <div class="award-meta mono">46th EBES Conference, Rome &middot; 2024</div>
+        </div>
+        <div class="award-item">
+          <div class="award-title">Dana Research Assistantship</div>
+          <div class="award-meta mono">Competitive faculty-mentored position &middot; 2024</div>
+        </div>
+        <div class="award-item">
+          <div class="award-title">Alpha Lambda Delta Honor Society</div>
+          <div class="award-meta mono">Top 20% of class &middot; Since Spring 2023</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER / CONTACT -->
+  <footer id="contact" aria-label="Contact and footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="footer-name">Anne Pham</div>
+          <p class="footer-desc">
+            Incoming PhD student at UMass Amherst's DREAM Lab, starting Fall 2026. Working at the intersection of machine learning and data management, co-advised by Professors Alexandra Meliou and Neha Makhija.
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Contact links">
+          <a href="mailto:phamn.anne@gmail.com" class="footer-link">
+            <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+            phamn.anne@gmail.com
+          </a>
+          <a href="https://github.com/annepham1512" class="footer-link" target="_blank" rel="noopener noreferrer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            github.com/annepham1512
+          </a>
+          <a href="https://linkedin.com/in/anne-pham-7454a5234" class="footer-link" target="_blank" rel="noopener noreferrer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            linkedin.com/in/anne-pham
+          </a>
+        </nav>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Anne Pham</span>
+        <span class="mono">Built from scratch</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
